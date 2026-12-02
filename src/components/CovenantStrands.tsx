@@ -105,7 +105,7 @@ export default function CovenantStrands() {
               </linearGradient>
             </defs>
 
-            {/* Strand 1 (Left - Bride) */}
+            {/* Strand 1 (Left - Groom) */}
             <path
               ref={pathLeftRef}
               d="M 60 20 C 130 90, 160 140, 200 180 C 240 220, 200 260, 200 290"
@@ -125,7 +125,7 @@ export default function CovenantStrands() {
               strokeLinecap="round"
             />
 
-            {/* Strand 3 (Right - Groom) */}
+            {/* Strand 3 (Right - Bride) */}
             <path
               ref={pathRightRef}
               d="M 340 20 C 270 90, 240 140, 200 180 C 160 220, 200 260, 200 290"
@@ -139,10 +139,10 @@ export default function CovenantStrands() {
           {/* Labels for strands */}
           <div className="absolute top-0 left-4 text-left">
             <span className="text-[10px] uppercase tracking-widest text-[#78223B] font-sans-clean font-bold block">
-              Bride
+              Groom
             </span>
             <span className="text-sm font-serif-luxury text-[#211B17] font-semibold">
-              {weddingData.couple.bride.firstName}
+              {weddingData.couple.groom.firstName}
             </span>
           </div>
 
@@ -155,10 +155,10 @@ export default function CovenantStrands() {
 
           <div className="absolute top-0 right-4 text-right">
             <span className="text-[10px] uppercase tracking-widest text-[#78223B] font-sans-clean font-bold block">
-              Groom
+              Bride
             </span>
             <span className="text-sm font-serif-luxury text-[#211B17] font-semibold">
-              {weddingData.couple.groom.firstName}
+              {weddingData.couple.bride.firstName}
             </span>
           </div>
         </div>

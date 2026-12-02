@@ -26,7 +26,7 @@ export default function FinalBlessing() {
       <div className="absolute inset-0 z-0 opacity-55 sm:opacity-65 pointer-events-none">
         <Image
           src="/images/couple/bg-couple.jpg"
-          alt="Sara & Mishel Watercolor Portrait"
+          alt="Mishel & Sara Watercolor Portrait"
           fill
           priority
           sizes="100vw"
@@ -63,9 +63,9 @@ export default function FinalBlessing() {
         {/* Couple & Date */}
         <div className="space-y-2">
           <h3 className="font-serif-luxury text-3xl sm:text-4xl text-[#211B17] font-bold tracking-wide">
-            {couple.bride.name}
-            <span className="font-script text-3xl text-[#78223B] mx-2 font-normal">&</span>
             {couple.groom.name}
+            <span className="font-script text-3xl text-[#78223B] mx-2 font-normal">&</span>
+            {couple.bride.name}
           </h3>
           <p className="text-xs uppercase tracking-[0.25em] text-[#8E681C] font-sans-clean font-bold">
             {wedding.date}

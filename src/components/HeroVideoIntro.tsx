@@ -71,11 +71,11 @@ export default function HeroVideoIntro() {
         {/* Couple Names - Luxury Serif */}
         <div className="space-y-2 md:space-y-4 my-2">
           <h1 className="font-serif-luxury text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight text-[#FAF7F2] font-normal leading-[1.08]">
-            <span className="block">{weddingData.couple.bride.name}</span>
+            <span className="block">{weddingData.couple.groom.name}</span>
             <span className="block font-script text-3xl sm:text-5xl md:text-6xl text-[#E7C982] my-1 md:my-2 font-normal lowercase">
               and
             </span>
-            <span className="block">{weddingData.couple.groom.name}</span>
+            <span className="block">{weddingData.couple.bride.name}</span>
           </h1>
         </div>
 

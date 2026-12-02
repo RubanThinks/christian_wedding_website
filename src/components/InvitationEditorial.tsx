@@ -19,7 +19,7 @@ export default function InvitationEditorial() {
       <div className="absolute inset-0 z-0 pointer-events-none opacity-65 sm:opacity-75">
         <Image
           src="/images/couple/bg-couple.jpg"
-          alt="Sara & Mishel Watercolor Artwork Background"
+          alt="Mishel & Sara Watercolor Artwork Background"
           fill
           priority
           sizes="100vw"
@@ -63,7 +63,7 @@ export default function InvitationEditorial() {
               <div className="relative w-full h-full rounded-full overflow-hidden shadow-[0_20px_50px_rgba(120,34,59,0.25)] ring-2 ring-[#D4A33B] ring-offset-4 ring-offset-white/95 border-2 border-[#D4A33B]/60 bg-white/40 backdrop-blur-xs transition-transform duration-700 group-hover:scale-[1.02]">
                 <Image
                   src="/images/couple/bg-couple.jpg"
-                  alt="Sara Jose & Mishel Mathew - Couple Artwork"
+                  alt="Mishel Mathew & Sara Jose - Couple Artwork"
                   fill
                   priority
                   sizes="(max-width: 640px) 256px, (max-width: 768px) 288px, 320px"
@@ -80,7 +80,7 @@ export default function InvitationEditorial() {
             <div className="mt-4 text-center">
               <div className="inline-block px-4 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-[#D4A33B]/50 shadow-md">
                 <p className="font-script text-base sm:text-lg text-[#78223B] leading-none">
-                  Sara &amp; Mishel
+                  Mishel &amp; Sara
                 </p>
                 <p className="text-[9px] uppercase tracking-[0.25em] text-[#8E681C] font-sans-clean font-bold mt-0.5">
                   Two Hearts • One Covenant
@@ -222,7 +222,7 @@ export default function InvitationEditorial() {
                       <div className="absolute bottom-3 inset-x-3 text-center z-20">
                         <div className="inline-block px-3 py-1 rounded-full bg-white/85 backdrop-blur-md border border-[#D4A33B]/50 shadow-sm">
                           <p className="font-script text-base sm:text-lg text-[#78223B] leading-none">
-                            Sara &amp; Mishel
+                            Mishel &amp; Sara
                           </p>
                           <p className="text-[8.5px] uppercase tracking-[0.2em] text-[#8E681C] font-sans-clean font-bold mt-0.5">
                             Walking in Sacred Grace

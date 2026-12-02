@@ -53,7 +53,7 @@ export default function NavigationBar() {
                   : "text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.7)] group-hover:text-[#F2DC9B]"
               }`}
             >
-              {weddingData.couple.bride.name.split(" ")[0]} & {weddingData.couple.groom.name.split(" ")[0]}
+              {weddingData.couple.groom.name.split(" ")[0]} & {weddingData.couple.bride.name.split(" ")[0]}
             </span>
             <LatinCross className="w-2.5 h-2.5 text-[#D4A33B]" />
           </div>

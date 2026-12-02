@@ -154,7 +154,7 @@ export const weddingData: WeddingConfig = {
 
   editorial: {
     invitationPreamble:
-      "Together with their families,\nSara Jose (Pazhayapurayil)\n&\nMishel Mathew (Mulavanal)\ninvite you to celebrate the beginning of their life together under the blessing of God.",
+      "Together with their families,\nMishel Mathew (Mulavanal)\n&\nSara Jose (Pazhayapurayil)\ninvite you to celebrate the beginning of their life together under the blessing of God.",
     covenantMetaphor: "A cord of three strands is not quickly broken.",
     aisleQuote: "Until we stand before God, and promise forever.",
     vowsQuote:

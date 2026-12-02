@@ -358,7 +358,7 @@ PRODID:-//Christian Wedding//Wedding Invitation//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:wedding-${couple.bride.firstName}-${couple.groom.firstName}-2027
+UID:wedding-${couple.groom.firstName}-${couple.bride.firstName}-2027
 DTSTAMP:20261001T000000Z
 DTSTART:20270116T103000
 DTEND:20270116T170000
